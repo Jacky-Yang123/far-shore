@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>远岸 · FAR SHORE</title>
+<link rel="stylesheet" href="./game/style.css">
+<link rel="stylesheet" href="./game/control.css">
+<link rel="stylesheet" href="./game/flightdeck.css">
+</head>
+<body>
+<canvas id="screen"></canvas>
+<section id="title" hidden>
+ <div class="brand"><svg width="42" height="32" viewBox="0 0 46 36" fill="none" stroke="currentColor" stroke-width="2.7"><path d="M3 28 21 4h5l17 24M10 28l13-17 8 11M17 28l6-8 6 8M3 32h40"/><path stroke="#e8a774" d="M34 18h11"/></svg><span>深空勘测署<small>DEEP SPACE SURVEY</small></span></div>
+ <div class="tools"><button id="sound" aria-label="开关声音" title="开关声音"><svg viewBox="0 0 24 24"><path d="M3 9h4l5-4v14l-5-4H3ZM16 8q4 4 0 8m3-11q7 7 0 14"/></svg></button><button id="full" aria-label="切换全屏" title="切换全屏"><svg viewBox="0 0 24 24"><path d="M4 9V4h5M15 4h5v5M4 15v5h5m6 0h5v-5"/></svg></button></div>
+ <div class="intro">
+ <h1>远岸</h1>
+ <div class="en">FAR SHORE</div>
+ <nav aria-label="主菜单">
+ <button id="continue" class="primary" hidden>继续航行<i></i></button>
+ <button id="start" class="primary">开始航行<i></i></button>
+ <button id="chapters"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M8.5 15.5 10 10l5.5-1.5L14 14z"/></svg>航程选段</button>
+ <button id="help"><svg viewBox="0 0 24 24"><path d="M3 5h6l3 2 3-2h6v14h-6l-3 2-3-2H3ZM12 7v13"/></svg>操作手册</button>
+ <button id="config"><svg viewBox="0 0 24 24"><path d="M4 7h4m4 0h8M4 17h8m4 0h4"/><circle cx="10" cy="7" r="2.4"/><circle cx="14" cy="17" r="2.4"/></svg>系统设置</button>
+ </nav></div>
+ <footer>
+  <div><svg viewBox="0 0 44 32" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><circle cx="22" cy="16" r="11"/><ellipse transform="rotate(-29 22 16)" cx="22" cy="16" rx="21" ry="5"/><circle cx="37" cy="6" r="2.4" fill="#ffc986"/></svg>栈湾星系<span>/</span>澄海轨道</div>
+  <div class="identity"><span>DS–07</span>岱山号<span>/</span>重型深空勘测船</div>
+ </footer>
+</section>
+<div id="play" hidden></div>
+<div id="overlay" hidden></div>
+<div id="loading" role="status" aria-live="polite">正在初始化航行系统…</div>
+<script>window.addEventListener('error',function(e){const el=document.querySelector('#loading');el.hidden=false;el.classList.add('error');el.textContent='启动出错　'+(e.message||'请检查 game 资源目录')+'　·　点击重试';el.onclick=()=>location.reload()})</script>
+<script src="./game/farshore.js"></script>
+</body></html>

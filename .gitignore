@@ -1,0 +1,10 @@
+node_modules/
+game/farshore.js
+review/
+verification/
+*.zip
+*.log
+.env*
+*.mp4
+*.pem
+*.key
