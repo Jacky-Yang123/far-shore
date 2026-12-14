@@ -23,3 +23,10 @@ npm test
 - [Three.js 许可](game/THREE-LICENSE.txt)。
 
 默认动态分辨率以 60 帧为目标，实际帧率取决于硬件和场景。可在设置里切换为固定精度。
+## 开源许可
+
+项目原创源代码采用 [MIT 许可证](LICENSE)，包括 JavaScript、GLSL 和 C++。欢迎修改、构建和分发代码，请保留版权声明与许可文本。
+
+- Three.js 使用 [MIT 许可证](game/THREE-LICENSE.txt)，其他依赖沿用各自许可。
+- materials/scans 中的 18 组扫描材质来自 Poly Haven，采用 CC0，详见[来源清单](materials/scans/README.md)。
+- 其余生成式贴图、合成语音和预烘焙光照数据不在上述代码许可范围内。仓库提供这些资源供本项目构建和运行。
